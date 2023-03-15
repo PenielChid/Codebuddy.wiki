@@ -1,8 +1,9 @@
-# Overview
-1. [An overview of codebuddy](#[An-Overview-of-Codebuddy](https://github.com/PenielChid/Codebuddy/wiki/An-Overview-Of-Codebuddy))
+  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 
-# Tasks
-1. [Creating an account](#[Creating-an-account](https://github.com/PenielChid/Codebuddy/wiki/Creating-an-account))
-2. [Creating a project](#[Creating-a-project)](https://github.com/PenielChid/Codebuddy/wiki/Creating-a-Project))
-3. [Creating a file](#[Creating-a-file](https://github.com/PenielChid/Codebuddy/wiki/Creating-a-file))
-4. [summarizing code](#[Summarizing-code](https://github.com/PenielChid/Codebuddy/wiki/Summarizing-code))
+
