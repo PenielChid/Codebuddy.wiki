@@ -1,5 +1,5 @@
 # Overview
-1. [An overview of codebyddy](#An-Overview-of-Codebuddy)
+1. [An overview of codebuddy](#An-Overview-of-Codebuddy)
 
 # Tasks
 1. [Creating an account](#Creating-an-account)
