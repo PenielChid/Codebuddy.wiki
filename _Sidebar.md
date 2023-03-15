@@ -1,8 +1,8 @@
 # Overview
-[An overview of codebyddy](#An-Overview-of-Codebuddy)
+1. [An overview of codebyddy](#An-Overview-of-Codebuddy)
 
 # Tasks
-[Creating an account](#Creating-an-account)
-[Creating a project](#Creating-a-project)
-[Creating a file](#Creating-a-file)
-[summarizing code](#Summarizing-code)
+1. [Creating an account](#Creating-an-account)
+2. [Creating a project](#Creating-a-project)
+3. [Creating a file](#Creating-a-file)
+4. [summarizing code](#Summarizing-code)
