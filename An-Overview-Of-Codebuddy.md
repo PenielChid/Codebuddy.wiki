@@ -6,5 +6,7 @@ Codebuddy is an AI assistant that provides support for all major programming lan
 * Analyse code
 * Debug code
 * Document code
-* Refract code
+* Refractor code
 * Generate code
+
+![Codebuddy feature](https://github.com/PenielChid/Codebuddy/blob/main/Screenshot%20(63).png)
