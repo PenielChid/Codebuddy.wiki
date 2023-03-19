@@ -12,3 +12,5 @@ Follow these steps to summarise your code
 
 ## Result
 The summary of your code will appear in the result tab.
+
+![Code Summary](https://github.com/PenielChid/Codebuddy/blob/main/codebuddy%20summarizer.png)
